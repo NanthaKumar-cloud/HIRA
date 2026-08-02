@@ -1,0 +1,13 @@
+datasets
+sentence-transformers
+transformers
+torch
+xgboost
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+scipy
+tqdm
+pypdf
